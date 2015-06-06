@@ -1,2 +1,2 @@
 ### Android
-* Material Design: https://www.google.com/design/spec/style/imagery.html#
+* Material Design: https://developer.android.com/design/downloads/index.html
