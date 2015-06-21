@@ -3,3 +3,6 @@
 * Creating Images and Icons:http://stackoverflow.com/questions/8871093/android-creating-images-and-icons
 * Modern Web Apps using MongoDB and JAX-RS - http://architects.dzone.com/articles/modern-web-apps-using-jax-rs
 * MongoLab: Username -> nirendeshpande, Pwd -> 25
+
+### Google App Engine
+* Cloud Endpoint explore: http://localhost:8080/_ah/api/explorer
