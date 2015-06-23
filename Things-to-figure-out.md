@@ -1,4 +1,11 @@
 ### General
+1. Google sign in screen with OAuth2
+2. Deploy REST services to EC2 connecting to MongoLab
+3. Deploy services to app engine connecting to its datastore
+4. More about MongoDB (Try uploading / downloading an image) especially on Android
+5. More on AngularJS, javascript in depth, HTML5, CSS basics and authentication using expiring tokens.
+
+### General
 1. Authentication/Authorization/Security
 
 ### Android Specific
