@@ -3,6 +3,7 @@
 * Creating Images and Icons:http://stackoverflow.com/questions/8871093/android-creating-images-and-icons
 * Modern Web Apps using MongoDB and JAX-RS - http://architects.dzone.com/articles/modern-web-apps-using-jax-rs
 * MongoLab: Username -> nirendeshpande, Pwd -> 25
+* How Google Sign In Works --> http://www.riskcompletefailure.com/2013/03/common-problems-with-google-sign-in-on.html
 
 ### Google App Engine
 * Cloud Endpoint explore: http://localhost:8080/_ah/api/explorer (local), https://your_app_id.appspot.com/_ah/api/explorer (cloud). app_id = medrecords-2180
