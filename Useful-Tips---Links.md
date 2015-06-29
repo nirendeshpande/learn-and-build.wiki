@@ -9,3 +9,6 @@
 * Cloud Endpoint explore: http://localhost:8080/_ah/api/explorer (local), https://your_app_id.appspot.com/_ah/api/explorer (cloud). app_id = medrecords-2180
 * http://rominirani.com/2014/01/10/google-cloud-endpoints-tutorial-part-1/
 * http://www.nilzorblog.com/2013/02/a-google-cloud-endpoints-hello-world.html
+
+### General
+* Sample JAX-RS and MongoDB example ->http://architects.dzone.com/articles/modern-web-apps-using-jax-rs
