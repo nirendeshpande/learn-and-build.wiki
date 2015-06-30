@@ -7,6 +7,7 @@
 
 ### General
 1. Authentication/Authorization/Security - https://developers.google.com/identity/sign-in/android/start-integrating
+2. OAuth Support for Jersey --> https://jersey.java.net/documentation/latest/security.html
 
 ### Android Specific
 1. Calling REST services from activities
