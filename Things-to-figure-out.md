@@ -1,5 +1,5 @@
 ### General
-1. Google sign in screen with OAuth2
+1. Google sign in screen with OAuth2. after sign in get the token out and use it to make secure call to the REST services deployed on EC2. Is this even possible ??
 2. Deploy REST services to EC2 connecting to MongoLab
 3. Deploy services to app engine connecting to its datastore
 4. More about MongoDB (Try uploading / downloading an image) especially on Android
