@@ -12,3 +12,4 @@
 
 ### General
 * Sample JAX-RS and MongoDB example ->http://architects.dzone.com/articles/modern-web-apps-using-jax-rs
+* oAuth2 Simplified --> https://aaronparecki.com/articles/2012/07/29/1/oauth2-simplified
