@@ -12,9 +12,12 @@
 
 ### General
 * Sample JAX-RS and MongoDB example ->http://architects.dzone.com/articles/modern-web-apps-using-jax-rs
-* oAuth2 Simplified --> https://aaronparecki.com/articles/2012/07/29/1/oauth2-simplified
 * Understanding Android App Signing --> https://coronalabs.com/blog/2014/08/26/tutorial-understanding-android-app-signing/
 
 ### RESTFul Services
 * Best Practice -->https://blog.apigee.com/taglist/restful 
-                -->http://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/         
+                -->http://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/  
+
+### Security
+* Article on Basic Auth and oAuth2 --> https://stormpath.com/blog/the-ultimate-guide-to-mobile-api-security/     
+* oAuth2 Simplified --> https://aaronparecki.com/articles/2012/07/29/1/oauth2-simplified  
