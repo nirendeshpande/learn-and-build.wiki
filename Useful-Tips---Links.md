@@ -21,3 +21,4 @@
 ### Security
 * Article on Basic Auth and oAuth2 --> https://stormpath.com/blog/the-ultimate-guide-to-mobile-api-security/     
 * oAuth2 Simplified --> https://aaronparecki.com/articles/2012/07/29/1/oauth2-simplified  
+* http://docs.oracle.com/javaee/6/tutorial/doc/bnbxj.html
